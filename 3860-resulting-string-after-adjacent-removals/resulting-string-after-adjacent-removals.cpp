@@ -1,5 +1,6 @@
 class Solution {
 public:
+// repeated
     string resultingString(string s) {
        vector<char>v;
        for(auto &c:s){
